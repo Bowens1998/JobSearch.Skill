@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Search Pipeline"
+  short_description: "Run an evidence-based job search end to end"
+  default_prompt: "Use $job-search-pipeline to manage my job search from profile analysis through interview preparation."
