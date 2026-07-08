@@ -1,4 +1,4 @@
-# Job Search Pipeline
+# JobSearch.Skill
 
 An evidence-based Codex skill for managing a job search from candidate profiling through interview preparation.
 
